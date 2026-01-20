@@ -32,7 +32,10 @@ class _CombineTextPageState extends State<CombineTextPage> {
 
   void combineText(){
     setState(() {
-      result = input1.text + " " + input2.text;
+      int num1 = int.tryParse(input1.text) ?? 0;
+      int num2 = int.tryParse(input2.text) ?? 0;
+
+      result = (num1 + num2).toString();
     });
   }
 
